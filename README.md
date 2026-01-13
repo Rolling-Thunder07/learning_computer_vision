@@ -1,2 +1,1 @@
-# learning_computer_vision
-Documenting my Learning of Computer Vision
+In this repository I will be documenting my progress of learning Computer Vision right from the basics of Python to Image Processing foundations, classical ML , PyTorch fundamentals, deep Learning and future things etc etc....
